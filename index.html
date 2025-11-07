@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#4361ee">
+  <title>Forkify Recipes</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <i class="fas fa-utensils me-2"></i>Forkify
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto" id="mainNav">
+          <li class="nav-item">
+            <a class="nav-link active" href="#" data-category="pizza"><i class="fas fa-home me-1"></i> Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-category="pasta"><i class="fas fa-pizza-slice me-1"></i> Pasta</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-category="salad"><i class="fas fa-leaf me-1"></i> Salads</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-category="chicken"><i class="fas fa-drumstick-bite me-1"></i> Chicken</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-category="beef"><i class="fas fa-hamburger me-1"></i> Beef</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-category="dessert"><i class="fas fa-ice-cream me-1"></i> Desserts</a>
+          </li>
+        </ul>
+        <div class="d-flex">
+          <div class="input-group">
+            <input type="text" class="form-control" placeholder="Search for recipes..." aria-label="Search for recipes">
+            <button class="btn btn-light" type="button"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="py-3 py-md-5">
+    <div class="container">
+      <!-- Weekly Meal Plan Section -->
+      <div class="row mb-4 mb-md-5">
+        <div class="col-12">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h4 mb-0">Weekly Meal Plan</h2>
+            <button id="generateMealPlan" class="btn btn-primary btn-sm">
+              <i class="fas fa-sync-alt me-1"></i> New Plan
+            </button>
+          </div>
+          
+          <div class="table-responsive rounded-3 shadow-sm">
+            <table class="table table-bordered mb-0 meal-plan-table">
+              <thead class="table-light">
+                <tr>
+                  <th class="text-nowrap">Day</th>
+                  <th class="text-nowrap"><i class="fas fa-coffee me-1"></i> Breakfast</th>
+                  <th class="text-nowrap"><i class="fas fa-utensils me-1"></i> Lunch</th>
+                  <th class="text-nowrap"><i class="fas fa-moon me-1"></i> Dinner</th>
+                </tr>
+              </thead>
+              <tbody id="weeklyMealPlan" class="bg-white">
+                <!-- Will be populated by JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recipes Section -->
+      <div class="row g-3 g-md-4" id="ROW"></div>
+    </div>
+  </section>
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+
+
